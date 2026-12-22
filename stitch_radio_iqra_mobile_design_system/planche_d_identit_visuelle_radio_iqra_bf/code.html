@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planche d&#39;Identité Visuelle — RADIO IQRA BF</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'vert-profond': '#073D32',
+        'vert-nuit': '#101C19',
+        'or': '#C9A44C',
+        'on-or': '#251A00',
+        'blanc': '#FFFFFF',
+        'blanc-casse': '#F5F4EF',
+        'live': '#BA1A1A',
+        'on-live': '#FFFFFF',
+        'success': '#1E4F43',
+        'on-success': '#FFFFFF',
+        'light-primary': '#073D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BBEDDD',
+        'light-on-primary-container': '#002019',
+        'light-secondary': '#775A01',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD2',
+        'light-on-secondary-container': '#251A00',
+        'light-surface': '#F5F4EF',
+        'light-on-surface': '#101C19',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#F6FEF9',
+        'light-surface-container-high': '#E6F4EE',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A76',
+        'light-outline-variant': '#DCE4E0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#84B5A6',
+        'dark-on-primary': '#002019',
+        'dark-primary-container': '#073D32',
+        'dark-on-primary-container': '#C9FBEB',
+        'dark-secondary': '#C9A44C',
+        'dark-on-secondary': '#251A00',
+        'dark-secondary-container': '#3F2E00',
+        'dark-on-secondary-container': '#FFDF9A',
+        'dark-surface': '#101C19',
+        'dark-on-surface': '#F5F4EF',
+        'dark-surface-container': '#152320',
+        'dark-surface-container-low': '#0C1613',
+        'dark-surface-container-high': '#1E2E2A',
+        'dark-on-surface-variant': '#BCCAC4',
+        'dark-outline': '#86948F',
+        'dark-outline-variant': '#27332F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'touch-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'arabic-headline': ['24px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'arabic-body': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'arabic-label': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .islamic-motif {
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A44C' stroke-opacity='0.14' stroke-width='1'%3E%3Crect x='16' y='16' width='32' height='32'/%3E%3Crect x='16' y='16' width='32' height='32' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body p-gutter-xl">
+  <div class="max-w-[1040px] mx-auto flex flex-col gap-gutter-xl">
+
+    <!-- En-tête Identité -->
+    <header class="bg-vert-profond text-blanc rounded-xl p-gutter-xl relative overflow-hidden border border-or/40 islamic-motif">
+      <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-lg">
+        <div>
+          <span class="font-label text-label-md text-or uppercase tracking-wider">Identité Visuelle Finalisée • Mission 01-BIS</span>
+          <h1 class="font-display text-display-lg text-blanc mt-gutter-xs">RADIO IQRA BF</h1>
+          <p class="font-body text-body-lg text-blanc-casse">La Voix du saint Coran — Radio islamique du Burkina Faso</p>
+        </div>
+        <div dir="rtl" lang="ar" class="bg-vert-nuit/85 border border-or/30 rounded-lg px-gutter-lg py-gutter-md text-right">
+          <p style="font-family: &#39;Amiri&#39;, serif;" class="text-arabic-headline text-or">إذاعة اقرأ</p>
+          <p style="font-family: &#39;Amiri&#39;, serif;" class="text-arabic-body text-blanc-casse">صوت القرآن الكريم</p>
+        </div>
+      </div>
+
+      <!-- Emplacements réservés Logo : Fond clair & Fond sombre -->
+      <div class="relative z-10 mt-gutter-lg pt-gutter-lg border-t border-or/25 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <div class="bg-blanc text-light-on-surface rounded-lg p-gutter-md flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-md bg-blanc-casse border-2 border-dashed border-vert-profond flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px] text-vert-profond" aria-hidden="true">radio</span>
+          </div>
+          <div>
+            <p class="font-title text-title-md text-vert-profond">Logo sur fond clair (réservé)</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Logo officiel à intégrer ultérieurement</p>
+          </div>
+        </div>
+        <div class="bg-vert-nuit text-blanc rounded-lg p-gutter-md border border-or/40 flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-md bg-vert-profond border-2 border-dashed border-or flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px] text-or" aria-hidden="true">radio</span>
+          </div>
+          <div>
+            <p class="font-title text-title-md text-blanc">Logo sur fond sombre (réservé)</p>
+            <p class="font-body text-body-sm text-or">Logo officiel à intégrer ultérieurement</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Palette Officielle -->
+    <section class="bg-light-surface-container rounded-xl p-gutter-xl border border-light-outline-variant">
+      <div class="flex items-baseline justify-between mb-gutter-lg">
+        <h2 class="font-headline text-headline-lg text-light-primary">Palette Officielle &amp; Règles de Couleurs</h2>
+        <span class="font-label text-label-md text-light-on-surface-variant">Contrastes WCAG AA &amp; zones tactiles &gt;= 48px</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-md">
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant">
+          <div class="h-20 bg-vert-profond flex items-end p-gutter-sm"><span class="font-label text-label-sm text-blanc">#073D32</span></div>
+          <div class="p-gutter-sm"><p class="font-title text-title-md">Vert profond</p><p class="font-body text-body-sm text-light-on-surface-variant">Dominante</p></div>
+        </div>
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant">
+          <div class="h-20 bg-vert-nuit flex items-end p-gutter-sm"><span class="font-label text-label-sm text-blanc">#101C19</span></div>
+          <div class="p-gutter-sm"><p class="font-title text-title-md">Vert nuit</p><p class="font-body text-body-sm text-light-on-surface-variant">Mode sombre</p></div>
+        </div>
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant">
+          <div class="h-20 bg-or flex items-end p-gutter-sm"><span class="font-label text-label-sm text-on-or">#C9A44C</span></div>
+          <div class="p-gutter-sm"><p class="font-title text-title-md">Or</p><p class="font-body text-body-sm text-light-on-surface-variant">Actions clés</p></div>
+        </div>
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant">
+          <div class="h-20 bg-blanc flex items-end p-gutter-sm border-b border-light-outline-variant"><span class="font-label text-label-sm text-light-on-surface">#FFFFFF</span></div>
+          <div class="p-gutter-sm"><p class="font-title text-title-md">Blanc</p><p class="font-body text-body-sm text-light-on-surface-variant">Cartes</p></div>
+        </div>
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant">
+          <div class="h-20 bg-blanc-casse flex items-end p-gutter-sm border-b border-light-outline-variant"><span class="font-label text-label-sm text-light-on-surface">#F5F4EF</span></div>
+          <div class="p-gutter-sm"><p class="font-title text-title-md">Blanc cassé</p><p class="font-body text-body-sm text-light-on-surface-variant">Fond clair</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Typographie, Icônes & Navigation/Mini-Lecteur -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+      <section class="bg-light-surface-container rounded-xl p-gutter-xl border border-light-outline-variant flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg text-light-primary">Typographie &amp; Accessibilité</h2>
+        <div class="border-b border-light-outline-variant pb-gutter-sm">
+          <span class="font-label text-label-sm text-light-secondary uppercase">Titres — Crimson Pro</span>
+          <p class="font-display text-display-lg-mobile text-light-on-surface">La Voix du saint Coran</p>
+        </div>
+        <div class="border-b border-light-outline-variant pb-gutter-sm">
+          <span class="font-label text-label-sm text-light-secondary uppercase">Interface — PT Sans (&gt;= 12px)</span>
+          <p class="font-body text-body-md text-light-on-surface">Aucun texte inférieur à 12px. Zones tactiles &gt;= 48px sur Android et iOS.</p>
+        </div>
+        <div dir="rtl" lang="ar" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">العربية — Amiri (RTL)</span>
+          <p style="font-family: &#39;Amiri&#39;, serif;" class="text-arabic-headline text-light-primary">إذاعة اقرأ — البث المباشر</p>
+        </div>
+      </section>
+
+      <section class="bg-light-surface-container rounded-xl p-gutter-xl border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-lg text-light-primary mb-gutter-xs">Navigation &amp; Mini-Lecteur</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md">
+            5 onglets (radio, library_music, mosque, explore, menu), lecteur audio global unique sur 6 états (direct, émission, pause, chargement, erreur, hors ligne), badge EN DIRECT réservé au flux actif et safe areas.
+          </p>
+        </div>
+
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant shadow-sm">
+          <div class="h-14 bg-vert-nuit text-blanc px-gutter-md flex items-center justify-between border-b border-or/30">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2 h-2 rounded-full bg-live inline-block"></span>
+              <span class="font-label text-label-sm text-or">EN DIRECT</span>
+              <span class="font-title text-title-md text-blanc">RADIO IQRA BF</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[20px] text-blanc-casse">expand_less</span>
+              <span class="w-9 h-9 rounded-full bg-or text-on-or inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]">pause</span>
+              </span>
+            </div>
+          </div>
+          <div class="h-16 bg-light-surface-container grid grid-cols-5 items-center text-center">
+            <div class="flex flex-col items-center text-light-primary">
+              <span class="material-symbols-outlined text-[20px]">radio</span>
+              <span class="font-label text-label-sm">Direct</span>
+            </div>
+            <div class="flex flex-col items-center text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[20px]">library_music</span>
+              <span class="font-label text-label-sm">Émissions</span>
+            </div>
+            <div class="flex flex-col items-center text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[20px]">mosque</span>
+              <span class="font-label text-label-sm">Prière</span>
+            </div>
+            <div class="flex flex-col items-center text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[20px]">explore</span>
+              <span class="font-label text-label-sm">Qibla</span>
+            </div>
+            <div class="flex flex-col items-center text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[20px]">menu</span>
+              <span class="font-label text-label-sm">Plus</span>
+            </div>
+          </div>
+          <div class="h-5 bg-light-surface-container flex items-center justify-center">
+            <span class="w-24 h-1 rounded-full bg-light-outline-variant inline-block"></span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </div>
+
+
+</body></html>

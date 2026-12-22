@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 — Mini-Lecteur (États complets) — RADIO IQRA BF</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'vert-profond': '#073D32',
+        'vert-nuit': '#101C19',
+        'or': '#C9A44C',
+        'on-or': '#251A00',
+        'blanc': '#FFFFFF',
+        'blanc-casse': '#F5F4EF',
+        'live': '#BA1A1A',
+        'on-live': '#FFFFFF',
+        'success': '#1E4F43',
+        'on-success': '#FFFFFF',
+        'light-primary': '#073D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BBEDDD',
+        'light-on-primary-container': '#002019',
+        'light-secondary': '#775A01',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD2',
+        'light-on-secondary-container': '#251A00',
+        'light-surface': '#F5F4EF',
+        'light-on-surface': '#101C19',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#F6FEF9',
+        'light-surface-container-high': '#E6F4EE',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A76',
+        'light-outline-variant': '#DCE4E0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#84B5A6',
+        'dark-on-primary': '#002019',
+        'dark-primary-container': '#073D32',
+        'dark-on-primary-container': '#C9FBEB',
+        'dark-secondary': '#C9A44C',
+        'dark-on-secondary': '#251A00',
+        'dark-secondary-container': '#3F2E00',
+        'dark-on-secondary-container': '#FFDF9A',
+        'dark-surface': '#101C19',
+        'dark-on-surface': '#F5F4EF',
+        'dark-surface-container': '#152320',
+        'dark-surface-container-low': '#0C1613',
+        'dark-surface-container-high': '#1E2E2A',
+        'dark-on-surface-variant': '#BCCAC4',
+        'dark-outline': '#86948F',
+        'dark-outline-variant': '#27332F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'touch-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'arabic-headline': ['24px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'arabic-body': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'arabic-label': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface flex flex-col justify-between relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-vert-profond text-blanc pt-10 pb-gutter-md px-gutter-lg border-b border-or/30">
+      <h1 class="font-headline text-headline-md text-blanc" data-design-text-token="headline-md">Mini-lecteur global</h1>
+      <p class="font-body text-body-sm text-blanc-casse" data-design-text-token="body-sm">
+        Un seul lecteur actif : passer du direct à une émission remplace le flux en cours.
+      </p>
+    </header>
+
+    <!-- Tous les états du Mini-Lecteur -->
+    <main class="flex-1 px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- 1. Direct en lecture -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">1. Direct en lecture (avec accès plein écran)</span>
+        <aside class="w-full min-h-[64px] bg-vert-nuit text-blanc px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm rounded-md border border-or/40 shadow-md">
+          <a href="../04-lecteur-plein-ecran/LecteurPleinEcran.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+            <div class="w-10 h-10 rounded-sm bg-vert-profond border border-or/40 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">graphic_eq</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-live text-on-live">
+                  <span class="w-1.5 h-1.5 rounded-full bg-blanc inline-block" aria-hidden="true"></span>
+                  <span class="font-label text-label-sm uppercase">EN DIRECT</span>
+                </span>
+                <span class="font-label text-label-sm text-or truncate">RADIO IQRA BF</span>
+              </div>
+              <p class="font-title text-title-md text-blanc truncate">Diffusion en direct (démo)</p>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-blanc-casse shrink-0" aria-hidden="true">expand_less</span>
+          </a>
+          <button type="button" aria-label="Mettre en pause" class="w-touch-min h-touch-min rounded-full bg-or text-on-or inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">pause</span>
+          </button>
+        </aside>
+      </section>
+
+      <!-- 2. Émission en cours (règle du lecteur global unique) -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">2. Émission en cours (remplace le direct)</span>
+        <aside class="w-full min-h-[64px] bg-vert-profond text-blanc px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm rounded-md border border-or/40 shadow-md">
+          <a href="../04-lecteur-plein-ecran/LecteurPleinEcran.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+            <div class="w-10 h-10 rounded-sm bg-vert-nuit border border-or/40 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">library_music</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <span class="font-label text-label-sm text-or block truncate">RADIO IQRA BF • Émission</span>
+              <p class="font-title text-title-md text-blanc truncate">Contenu audio sélectionné (démo)</p>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-blanc-casse shrink-0" aria-hidden="true">expand_less</span>
+          </a>
+          <button type="button" aria-label="Reprendre la lecture" class="w-touch-min h-touch-min rounded-full bg-or text-on-or inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">play_arrow</span>
+          </button>
+        </aside>
+      </section>
+
+      <!-- 3. État en pause -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">3. État en pause</span>
+        <aside class="w-full min-h-[64px] bg-vert-nuit text-blanc px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm rounded-md border border-or/40 shadow-md">
+          <a href="../04-lecteur-pause/LecteurPause.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+            <div class="w-10 h-10 rounded-sm bg-vert-profond border border-or/40 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">pause_circle</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <span class="font-label text-label-sm text-or block truncate">RADIO IQRA BF • En pause</span>
+              <p class="font-title text-title-md text-blanc-casse truncate">Lecture interrompue</p>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-blanc-casse shrink-0" aria-hidden="true">expand_less</span>
+          </a>
+          <button type="button" aria-label="Reprendre la lecture" class="w-touch-min h-touch-min rounded-full bg-or text-on-or inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">play_arrow</span>
+          </button>
+        </aside>
+      </section>
+
+      <!-- 4. État de chargement -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">4. État de chargement</span>
+        <aside role="status" class="w-full min-h-[64px] bg-vert-nuit text-blanc px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm rounded-md border border-dark-outline-variant">
+          <a href="../04-lecteur-connexion/LecteurConnexion.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+            <span class="w-6 h-6 rounded-full border-2 border-dark-outline-variant border-t-or animate-spin shrink-0" aria-hidden="true"></span>
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-or block">RADIO IQRA BF</span>
+              <p class="font-body text-body-md text-blanc-casse truncate">Connexion au flux audio...</p>
+            </div>
+          </a>
+          <button type="button" disabled aria-label="Chargement" class="w-touch-min h-touch-min rounded-full bg-dark-surface-container-high text-dark-on-surface-variant inline-flex items-center justify-center shrink-0 opacity-60">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">hourglass_top</span>
+          </button>
+        </aside>
+      </section>
+
+      <!-- 5. État d'erreur -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">5. État d&#39;erreur</span>
+        <aside role="alert" class="w-full min-h-[64px] bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm rounded-md border border-light-error/30">
+          <a href="../04-lecteur-erreur/LecteurErreur.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+            <span class="material-symbols-outlined text-[22px] text-light-error shrink-0" aria-hidden="true">error_outline</span>
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-light-error block">RADIO IQRA BF</span>
+              <p class="font-body text-body-md text-light-on-error-container truncate">Erreur de connexion</p>
+            </div>
+          </a>
+          <a href="../04-lecteur-connexion/LecteurConnexion.html" class="min-h-touch-min px-gutter-md rounded-md bg-light-error text-light-on-error font-label text-label-md inline-flex items-center shrink-0">Réessayer</a>
+        </aside>
+      </section>
+
+      <!-- 6. État hors ligne -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">6. État hors ligne</span>
+        <aside class="w-full min-h-[64px] bg-dark-surface-container-high text-dark-on-surface px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm rounded-md border border-dark-outline">
+          <a href="../04-lecteur-hors-ligne/LecteurHorsLigne.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+            <span class="material-symbols-outlined text-[22px] text-or shrink-0" aria-hidden="true">wifi_off</span>
+            <div class="min-w-0">
+              <span class="font-label text-label-sm text-dark-on-surface-variant block">RADIO IQRA BF</span>
+              <p class="font-body text-body-md text-dark-on-surface truncate">Hors ligne — Flux indisponible</p>
+            </div>
+          </a>
+          <a href="../04-lecteur-connexion/LecteurConnexion.html" class="min-h-touch-min px-gutter-md rounded-md border border-or text-or font-label text-label-md inline-flex items-center shrink-0">Actualiser</a>
+        </aside>
+      </section>
+
+    </main>
+
+    <!-- Empilement final : Mini-lecteur AR RTL + Barre de navigation inférieure -->
+    <footer class="w-full flex flex-col shadow-xl">
+      <aside dir="rtl" lang="ar" aria-label="المشغل المصغر" class="w-full min-h-[64px] bg-vert-nuit text-blanc px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm border-t border-or/40">
+        <div class="flex items-center gap-gutter-sm min-w-0 flex-1">
+          <div class="w-10 h-10 rounded-sm bg-vert-profond border border-or/40 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">graphic_eq</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-live text-on-live">
+                <span class="w-1.5 h-1.5 rounded-full bg-blanc inline-block" aria-hidden="true"></span>
+                <span style="font-family: &#39;Amiri&#39;, serif;" class="text-arabic-label">مباشر</span>
+              </span>
+              <span class="font-label text-label-sm text-or truncate">RADIO IQRA BF</span>
+            </div>
+            <p style="font-family: &#39;Amiri&#39;, serif;" class="text-arabic-body text-blanc truncate">البث المباشر</p>
+          </div>
+        </div>
+        <button type="button" aria-label="إيقاف مؤقت" class="w-touch-min h-touch-min rounded-full bg-or text-on-or inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">pause</span>
+        </button>
+      </aside>
+      <nav aria-label="Navigation principale" class="w-full h-16 bg-light-surface-container border-t border-light-outline-variant grid grid-cols-5 items-center">
+        <a href="../03-accueil-direct/AccueilDirect.html" aria-current="page" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-primary border-t-2 border-or bg-light-primary-container/25">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">radio</span>
+          <span class="font-label text-label-sm">Direct</span>
+        </a>
+        <a href="#route-emissions" aria-disabled="true" title="Prévu en Mission 03 : screens/06-emissions/" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">library_music</span>
+          <span class="font-label text-label-sm">Émissions</span>
+        </a>
+        <a href="#route-priere" aria-disabled="true" title="Prévu en Mission 03 : screens/10-priere/" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mosque</span>
+          <span class="font-label text-label-sm">Prière</span>
+        </a>
+        <a href="#route-qibla" aria-disabled="true" title="Prévu en Mission 03 : screens/13-qibla/" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-sm">Qibla</span>
+        </a>
+        <a href="#route-plus" aria-disabled="true" title="Prévu en Mission 03 : screens/15-plus/" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          <span class="font-label text-label-sm">Plus</span>
+        </a>
+      </nav>
+      <div class="h-6 bg-light-surface-container flex items-center justify-center">
+        <span class="w-28 h-1 rounded-full bg-light-outline-variant inline-block" aria-hidden="true"></span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 — Accueil Direct — RADIO IQRA BF</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'vert-profond': '#073D32',
+        'vert-nuit': '#101C19',
+        'or': '#C9A44C',
+        'on-or': '#251A00',
+        'blanc': '#FFFFFF',
+        'blanc-casse': '#F5F4EF',
+        'live': '#BA1A1A',
+        'on-live': '#FFFFFF',
+        'success': '#1E4F43',
+        'on-success': '#FFFFFF',
+        'light-primary': '#073D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BBEDDD',
+        'light-on-primary-container': '#002019',
+        'light-secondary': '#775A01',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD2',
+        'light-on-secondary-container': '#251A00',
+        'light-surface': '#F5F4EF',
+        'light-on-surface': '#101C19',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#F6FEF9',
+        'light-surface-container-high': '#E6F4EE',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A76',
+        'light-outline-variant': '#DCE4E0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#84B5A6',
+        'dark-on-primary': '#002019',
+        'dark-primary-container': '#073D32',
+        'dark-on-primary-container': '#C9FBEB',
+        'dark-secondary': '#C9A44C',
+        'dark-on-secondary': '#251A00',
+        'dark-secondary-container': '#3F2E00',
+        'dark-on-secondary-container': '#FFDF9A',
+        'dark-surface': '#101C19',
+        'dark-on-surface': '#F5F4EF',
+        'dark-surface-container': '#152320',
+        'dark-surface-container-low': '#0C1613',
+        'dark-surface-container-high': '#1E2E2A',
+        'dark-on-surface-variant': '#BCCAC4',
+        'dark-outline': '#86948F',
+        'dark-outline-variant': '#27332F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'touch-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'arabic-headline': ['24px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'arabic-body': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'arabic-label': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col relative pb-44" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Safe Area Top + Header mobile -->
+    <div class="bg-vert-profond text-blanc pt-10 sticky top-0 z-30 border-b border-or/30">
+      <!-- COMPONENT: header-mobile -->
+      <header class="w-full h-14 px-gutter-lg flex items-center justify-between" data-component-id="header-mobile" data-component-type="navigation" data-component-variant="header">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-sm bg-vert-nuit border border-dashed border-or/70 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-or" aria-hidden="true">radio</span>
+          </div>
+          <span class="font-headline text-title-lg text-blanc" data-design-text-token="title-lg">RADIO IQRA BF</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="toggleTheme()" aria-label="Basculer mode clair ou sombre" class="w-touch-min h-touch-min inline-flex items-center justify-center rounded-full text-blanc hover:bg-vert-nuit">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">dark_mode</span>
+          </button>
+          <button type="button" onclick="toggleLang()" aria-label="Changer de langue" class="min-w-touch-min h-touch-min px-gutter-xs inline-flex items-center justify-center rounded-full text-blanc hover:bg-vert-nuit">
+            <span id="lang-btn-label" class="font-label text-label-md text-or" data-design-text-token="label-md">عربية</span>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Contenu principal -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Carte principale du Direct -->
+      <section class="bg-vert-profond text-blanc rounded-xl p-gutter-xl relative overflow-hidden border border-or/40 shadow-md flex flex-col items-center text-center gap-gutter-lg">
+        <!-- Motif géométrique discret -->
+        <svg aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none opacity-15" viewBox="0 0 358 320" fill="none">
+          <circle cx="179" cy="160" r="110" stroke="#C9A44C" stroke-width="0.9"></circle>
+          <rect x="109" y="90" width="140" height="140" stroke="#C9A44C" stroke-width="0.8"></rect>
+          <rect x="109" y="90" width="140" height="140" stroke="#C9A44C" stroke-width="0.8" transform="rotate(45 179 160)"></rect>
+        </svg>
+
+        <!-- Ligne supérieure : Badge statut (EN DIRECT uniquement si lecture réelle) + Indicateur de connexion -->
+        <div class="relative z-10 w-full flex items-center justify-between gap-gutter-sm">
+          <!-- COMPONENT: badge-standby -->
+          <span id="live-badge" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-vert-nuit text-blanc-casse border border-or/40" data-component-id="badge-standby" data-component-type="feedback" data-component-variant="badge-standby">
+            <span id="live-badge-dot" class="w-2 h-2 rounded-full bg-or inline-block" aria-hidden="true"></span>
+            <span id="live-badge-text" class="font-label text-label-sm uppercase" data-design-text-token="label-sm">PRÊT</span>
+          </span>
+
+          <span class="inline-flex items-center gap-gutter-xs text-blanc-casse">
+            <span id="conn-icon" class="material-symbols-outlined text-[16px] text-or" aria-hidden="true">podcasts</span>
+            <span id="conn-status-text" class="font-label text-label-sm text-blanc-casse" data-design-text-token="label-sm">En attente de lecture</span>
+          </span>
+        </div>
+
+        <!-- Identité station -->
+        <div class="relative z-10 flex flex-col items-center gap-gutter-xs">
+          <h1 class="font-display text-display-lg-mobile text-blanc" data-design-text-token="display-lg-mobile">RADIO IQRA BF</h1>
+          <p id="slogan-text" class="font-body text-body-md text-or" data-design-text-token="body-md">La Voix du saint Coran</p>
+        </div>
+
+        <!-- Grand bouton circulaire Lecture / Pause (prototype visuel cohérent avec l'état) -->
+        <div class="relative z-10 flex flex-col items-center gap-gutter-sm">
+          <button id="main-play-btn" type="button" onclick="handleMainAction()" data-prototype-control="true" title="Prototype visuel (flux audio non connecté)" aria-label="Écouter le direct (prototype visuel)" class="w-20 h-20 rounded-full bg-or text-on-or inline-flex items-center justify-center shadow-lg transition-transform duration-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blanc">
+            <span id="main-play-icon" class="material-symbols-outlined text-[40px]" aria-hidden="true">play_arrow</span>
+          </button>
+          <span id="play-state-hint" class="font-label text-label-md text-blanc-casse" data-design-text-token="label-md">
+            Prêt à écouter • Toucher pour démarrer
+          </span>
+          <span id="prototype-note" class="font-label text-label-sm text-or" data-design-text-token="label-sm">
+            Prototype visuel • Flux audio non connecté
+          </span>
+        </div>
+      </section>
+
+      <!-- Section « À l'antenne » (données dynamiques clairement identifiées) -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="on-air-heading" class="font-headline text-headline-md text-light-primary dark:text-dark-primary" data-design-text-token="headline-md">
+            À l&#39;antenne
+          </h2>
+          <a href="../04-lecteur-plein-ecran/LecteurPleinEcran.html" class="font-label text-label-md text-light-secondary dark:text-dark-secondary inline-flex items-center gap-1 min-h-touch-min">
+            <span id="open-player-link" data-design-text-token="label-md">Plein écran</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_full</span>
+          </a>
+        </div>
+        <article class="bg-light-surface-container dark:bg-dark-surface-container rounded-lg border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">graphic_eq</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <span id="demo-tag" class="font-label text-label-sm text-light-secondary dark:text-dark-secondary uppercase" data-design-text-token="label-sm">
+              Données dynamiques • Démonstration
+            </span>
+            <h3 id="on-air-title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate" data-design-text-token="title-md">
+              Métadonnées du flux en attente
+            </h3>
+            <p id="on-air-desc" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Les informations réelles de l&#39;antenne s&#39;afficheront ici après connexion au flux.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Accès rapides : Émissions & Horaires de prière (routes Mission 03) -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 id="quick-access-heading" class="font-headline text-headline-md text-light-primary dark:text-dark-primary" data-design-text-token="headline-md">
+          Accès rapides
+        </h2>
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <a href="#route-emissions" onclick="notifyPlannedRoute(&#39;Émissions&#39;, &#39;screens/06-emissions/&#39;, event)" class="bg-light-surface-container dark:bg-dark-surface-container rounded-lg border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm min-h-touch-min hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors">
+            <div class="w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">library_music</span>
+            </div>
+            <h3 id="qa-emissions-title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Émissions</h3>
+            <p id="qa-emissions-desc" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Catalogue audio</p>
+          </a>
+
+          <a href="#route-priere" onclick="notifyPlannedRoute(&#39;Prière&#39;, &#39;screens/10-priere/&#39;, event)" class="bg-light-surface-container dark:bg-dark-surface-container rounded-lg border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm min-h-touch-min hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors">
+            <div class="w-10 h-10 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mosque</span>
+            </div>
+            <h3 id="qa-prayer-title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Prière</h3>
+            <p id="qa-prayer-desc" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Horaires du jour</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Notification discrète pour les écrans prévus en Mission 03 -->
+      <div id="route-toast" role="status" hidden class="rounded-lg bg-vert-nuit text-blanc border border-or/40 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <span id="route-toast-text" class="font-body text-body-sm text-blanc-casse"></span>
+        <button type="button" onclick="this.parentElement.hidden = true" aria-label="Fermer" class="w-touch-min h-touch-min inline-flex items-center justify-center text-or shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+    </main>
+
+    <!-- Zone basse fixe : Mini-lecteur persistant + Barre de navigation inférieure (5 onglets) -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-40 flex flex-col shadow-xl">
+      <!-- Mini-lecteur global persistant -->
+      <aside id="mini-player-bar" aria-label="Mini-lecteur audio" class="w-full min-h-[64px] bg-vert-nuit text-blanc px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm border-t border-or/40" data-component-id="mini-player-global" data-component-type="navigation" data-component-variant="mini-player-ready">
+        <a href="../04-lecteur-plein-ecran/LecteurPleinEcran.html" class="flex items-center gap-gutter-sm min-w-0 flex-1 min-h-touch-min">
+          <div class="w-10 h-10 rounded-sm bg-vert-profond border border-or/40 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">graphic_eq</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center gap-gutter-xs">
+              <span id="mini-live-badge" hidden class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-live text-on-live">
+                <span class="w-1.5 h-1.5 rounded-full bg-blanc inline-block" aria-hidden="true"></span>
+                <span id="mini-live-label" class="font-label text-label-sm uppercase" data-design-text-token="label-sm">EN DIRECT</span>
+              </span>
+              <span class="font-label text-label-sm text-or truncate" data-design-text-token="label-sm">RADIO IQRA BF</span>
+            </div>
+            <p id="mini-title" class="font-title text-title-md text-blanc truncate" data-design-text-token="title-md">Prêt à écouter</p>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-blanc-casse shrink-0" aria-hidden="true">expand_less</span>
+        </a>
+        <button id="mini-play-btn" type="button" onclick="handleMainAction()" aria-label="Écouter le direct" class="w-touch-min h-touch-min rounded-full bg-or text-on-or inline-flex items-center justify-center shrink-0">
+          <span id="mini-play-icon" class="material-symbols-outlined text-[24px]" aria-hidden="true">play_arrow</span>
+        </button>
+      </aside>
+
+      <!-- Barre de navigation inférieure (5 onglets) -->
+      <nav aria-label="Navigation principale" class="w-full h-16 bg-light-surface-container dark:bg-dark-surface border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-5 items-center" data-component-id="bottom-nav-fr" data-component-type="navigation" data-component-variant="bottom-nav">
+        <a href="./AccueilDirect.html" aria-current="page" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-primary dark:text-or border-t-2 border-or bg-light-primary-container/25 dark:bg-dark-primary-container/30">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">radio</span>
+          <span id="nav-direct" class="font-label text-label-sm" data-design-text-token="label-sm">Direct</span>
+        </a>
+        <a href="#route-emissions" onclick="notifyPlannedRoute(&#39;Émissions&#39;, &#39;screens/06-emissions/&#39;, event)" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">library_music</span>
+          <span id="nav-emissions" class="font-label text-label-sm" data-design-text-token="label-sm">Émissions</span>
+        </a>
+        <a href="#route-priere" onclick="notifyPlannedRoute(&#39;Prière&#39;, &#39;screens/10-priere/&#39;, event)" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mosque</span>
+          <span id="nav-priere" class="font-label text-label-sm" data-design-text-token="label-sm">Prière</span>
+        </a>
+        <a href="#route-qibla" onclick="notifyPlannedRoute(&#39;Qibla&#39;, &#39;screens/13-qibla/&#39;, event)" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span id="nav-qibla" class="font-label text-label-sm" data-design-text-token="label-sm">Qibla</span>
+        </a>
+        <a href="#route-plus" onclick="notifyPlannedRoute(&#39;Plus&#39;, &#39;screens/15-plus/&#39;, event)" class="min-h-touch-min h-full flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          <span id="nav-plus" class="font-label text-label-sm" data-design-text-token="label-sm">Plus</span>
+        </a>
+      </nav>
+      <div class="h-6 bg-light-surface-container dark:bg-dark-surface flex items-center justify-center">
+        <span class="w-28 h-1 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant inline-block" aria-hidden="true"></span>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // États supportés : 'ready' | 'connecting' | 'playing' | 'paused' | 'error' | 'offline'
+    let streamState = 'ready';
+    let isDark = false;
+    let lang = 'fr';
+
+    const i18n = {
+      fr: {
+        dir: 'ltr', langBtn: 'عربية', slogan: 'La Voix du saint Coran',
+        onAir: 'À l\'antenne', fullScreen: 'Plein écran', demo: 'Données dynamiques • Démonstration',
+        onAirTitle: 'Métadonnées du flux en attente',
+        onAirDesc: 'Les informations réelles de l\'antenne s\'afficheront ici après connexion au flux.',
+        quick: 'Accès rapides', qaEm: 'Émissions', qaEmSub: 'Catalogue audio',
+        qaPr: 'Prière', qaPrSub: 'Horaires du jour',
+        nav: ['Direct', 'Émissions', 'Prière', 'Qibla', 'Plus'],
+        states: {
+          ready: { badge: 'PRÊT', live: false, connIcon: 'podcasts', conn: 'En attente de lecture', btnIcon: 'play_arrow', hint: 'Prêt à écouter • Toucher pour démarrer', mini: 'Prêt à écouter' },
+          connecting: { badge: 'CONNEXION', live: false, connIcon: 'sync', conn: 'Vérification du flux...', btnIcon: 'hourglass_top', hint: 'Connexion au flux en cours...', mini: 'Connexion en cours...' },
+          playing: { badge: 'EN DIRECT', live: true, connIcon: 'wifi', conn: 'Flux connecté', btnIcon: 'pause', hint: 'Lecture en cours • Toucher pour pause', mini: 'Direct audio' },
+          paused: { badge: 'EN PAUSE', live: false, connIcon: 'pause_circle', conn: 'Lecture en pause', btnIcon: 'play_arrow', hint: 'En pause • Toucher pour reprendre', mini: 'Lecture en pause' },
+          error: { badge: 'ERREUR', live: false, connIcon: 'error_outline', conn: 'Flux inaccessible', btnIcon: 'refresh', hint: 'Erreur de lecture • Toucher pour réessayer', mini: 'Erreur de connexion' },
+          offline: { badge: 'HORS LIGNE', live: false, connIcon: 'wifi_off', conn: 'Aucune connexion réseau', btnIcon: 'wifi_off', hint: 'Hors ligne • Vérifiez votre connexion', mini: 'Hors ligne' }
+        }
+      },
+      ar: {
+        dir: 'rtl', langBtn: 'FR', slogan: 'صوت القرآن الكريم',
+        onAir: 'على الهواء الآن', fullScreen: 'ملء الشاشة', demo: 'بيانات ديناميكية • نص تجريبي',
+        onAirTitle: 'في انتظار بيانات البث',
+        onAirDesc: 'ستظهر بيانات البث الفعلية هنا عند الاتصال بالبث المباشر.',
+        quick: 'وصول سريع', qaEm: 'البرامج', qaEmSub: 'المكتبة الصوتية',
+        qaPr: 'الصلاة', qaPrSub: 'مواقيت اليوم',
+        nav: ['مباشر', 'البرامج', 'الصلاة', 'القبلة', 'المزيد'],
+        states: {
+          ready: { badge: 'جاهز', live: false, connIcon: 'podcasts', conn: 'في انتظار التشغيل', btnIcon: 'play_arrow', hint: 'جاهز للاستماع • اضغط للبدء', mini: 'جاهز للاستماع' },
+          connecting: { badge: 'جاري الاتصال', live: false, connIcon: 'sync', conn: 'التحقق من البث...', btnIcon: 'hourglass_top', hint: 'جاري الاتصال بالبث...', mini: 'جاري الاتصال...' },
+          playing: { badge: 'مباشر', live: true, connIcon: 'wifi', conn: 'متصل بالبث', btnIcon: 'pause', hint: 'جاري التشغيل • اضغط للإيقاف المؤقت', mini: 'البث المباشر' },
+          paused: { badge: 'متوقف', live: false, connIcon: 'pause_circle', conn: 'الإيقاف المؤقت', btnIcon: 'play_arrow', hint: 'متوقف مؤقتاً • اضغط للاستئناف', mini: 'متوقف مؤقتاً' },
+          error: { badge: 'خطأ', live: false, connIcon: 'error_outline', conn: 'تعذر الاتصال بالبث', btnIcon: 'refresh', hint: 'حدث خطأ • اضغط للمحاولة', mini: 'خطأ في الاتصال' },
+          offline: { badge: 'غير متصل', live: false, connIcon: 'wifi_off', conn: 'لا يوجد اتصال بالشبكة', btnIcon: 'wifi_off', hint: 'غير متصل بالإنترنت', mini: 'غير متصل' }
+        }
+      }
+    };
+
+    function renderStreamState() {
+      const t = i18n[lang];
+      const s = t.states[streamState];
+      const badge = document.getElementById('live-badge');
+      const dot = document.getElementById('live-badge-dot');
+      const mainBtn = document.getElementById('main-play-btn');
+
+      document.getElementById('live-badge-text').textContent = s.badge;
+      document.getElementById('conn-icon').textContent = s.connIcon;
+      document.getElementById('conn-status-text').textContent = s.conn;
+      document.getElementById('main-play-icon').textContent = s.btnIcon;
+      document.getElementById('mini-play-icon').textContent = s.btnIcon;
+      document.getElementById('play-state-hint').textContent = s.hint;
+      document.getElementById('mini-title').textContent = s.mini;
+      document.getElementById('mini-live-badge').hidden = !s.live;
+
+      if (s.live) {
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-live text-on-live';
+        dot.className = 'w-2 h-2 rounded-full bg-blanc inline-block';
+      } else {
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-vert-nuit text-blanc-casse border border-or/40';
+        dot.className = 'w-2 h-2 rounded-full bg-or inline-block';
+      }
+
+      if (streamState === 'error') {
+        mainBtn.className = 'w-20 h-20 rounded-full bg-light-error text-light-on-error inline-flex items-center justify-center shadow-lg transition-transform duration-state-change hover:scale-105 active:scale-95';
+      } else if (streamState === 'offline') {
+        mainBtn.className = 'w-20 h-20 rounded-full bg-vert-nuit text-or border border-or inline-flex items-center justify-center shadow-lg';
+      } else {
+        mainBtn.className = 'w-20 h-20 rounded-full bg-or text-on-or inline-flex items-center justify-center shadow-lg transition-transform duration-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blanc';
+      }
+    }
+
+    function handleMainAction() {
+      if (streamState === 'ready' || streamState === 'paused' || streamState === 'error') {
+        streamState = 'connecting';
+        renderStreamState();
+      } else if (streamState === 'playing') {
+        streamState = 'paused';
+        renderStreamState();
+      } else if (streamState === 'connecting') {
+        streamState = 'ready';
+        renderStreamState();
+      }
+      const toast = document.getElementById('route-toast');
+      const text = document.getElementById('route-toast-text');
+      text.textContent = lang === 'fr'
+        ? 'Prototype visuel : le moteur audio n\'est pas encore connecté à un flux réel.'
+        : 'نموذج بصري: لم يتم ربط مشغل الصوت بالبث الفعلي بعد.';
+      toast.hidden = false;
+    }
+
+    function notifyPlannedRoute(label, targetPath, event) {
+      if (event) event.preventDefault();
+      const toast = document.getElementById('route-toast');
+      const text = document.getElementById('route-toast-text');
+      text.textContent = lang === 'fr'
+        ? `Onglet « ${label} » prévu dans la structure finale (${targetPath}).`
+        : `قسم « ${label} » مبرمج في المرحلة القادمة (${targetPath}).`;
+      toast.hidden = false;
+    }
+
+    function toggleTheme() {
+      isDark = !isDark;
+      document.documentElement.classList.toggle('dark', isDark);
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+
+    function toggleLang() {
+      lang = lang === 'fr' ? 'ar' : 'fr';
+      const t = i18n[lang];
+      document.documentElement.setAttribute('dir', t.dir);
+      document.documentElement.setAttribute('lang', lang);
+      document.getElementById('lang-btn-label').textContent = t.langBtn;
+      document.getElementById('slogan-text').textContent = t.slogan;
+      document.getElementById('prototype-note').textContent = lang === 'fr'
+        ? 'Prototype visuel • Flux audio non connecté'
+        : 'نموذج بصري • البث غير متصل بعد';
+      document.getElementById('on-air-heading').textContent = t.onAir;
+      document.getElementById('open-player-link').textContent = t.fullScreen;
+      document.getElementById('demo-tag').textContent = t.demo;
+      document.getElementById('on-air-title').textContent = t.onAirTitle;
+      document.getElementById('on-air-desc').textContent = t.onAirDesc;
+      document.getElementById('quick-access-heading').textContent = t.quick;
+      document.getElementById('qa-emissions-title').textContent = t.qaEm;
+      document.getElementById('qa-emissions-desc').textContent = t.qaEmSub;
+      document.getElementById('qa-prayer-title').textContent = t.qaPr;
+      document.getElementById('qa-prayer-desc').textContent = t.qaPrSub;
+      ['nav-direct', 'nav-emissions', 'nav-priere', 'nav-qibla', 'nav-plus'].forEach((id, idx) => {
+        document.getElementById(id).textContent = t.nav[idx];
+      });
+      renderStreamState();
+    }
+
+    renderStreamState();
+  </script>
+
+
+</body></html>

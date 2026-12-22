@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 — Lecteur Plein Écran (Lecture) — RADIO IQRA BF</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'vert-profond': '#073D32',
+        'vert-nuit': '#101C19',
+        'or': '#C9A44C',
+        'on-or': '#251A00',
+        'blanc': '#FFFFFF',
+        'blanc-casse': '#F5F4EF',
+        'live': '#BA1A1A',
+        'on-live': '#FFFFFF',
+        'success': '#1E4F43',
+        'on-success': '#FFFFFF',
+        'light-primary': '#073D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BBEDDD',
+        'light-on-primary-container': '#002019',
+        'light-secondary': '#775A01',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD2',
+        'light-on-secondary-container': '#251A00',
+        'light-surface': '#F5F4EF',
+        'light-on-surface': '#101C19',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#F6FEF9',
+        'light-surface-container-high': '#E6F4EE',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A76',
+        'light-outline-variant': '#DCE4E0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#84B5A6',
+        'dark-on-primary': '#002019',
+        'dark-primary-container': '#073D32',
+        'dark-on-primary-container': '#C9FBEB',
+        'dark-secondary': '#C9A44C',
+        'dark-on-secondary': '#251A00',
+        'dark-secondary-container': '#3F2E00',
+        'dark-on-secondary-container': '#FFDF9A',
+        'dark-surface': '#101C19',
+        'dark-on-surface': '#F5F4EF',
+        'dark-surface-container': '#152320',
+        'dark-surface-container-low': '#0C1613',
+        'dark-surface-container-high': '#1E2E2A',
+        'dark-on-surface-variant': '#BCCAC4',
+        'dark-outline': '#86948F',
+        'dark-outline-variant': '#27332F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'touch-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'arabic-headline': ['24px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'arabic-body': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'arabic-label': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-vert-nuit text-blanc font-body antialiased">
+  <main class="min-h-[884px] w-full max-w-[390px] mx-auto bg-vert-nuit flex flex-col justify-between px-gutter-lg pt-12 pb-10 relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- En-tête lecteur : Retour, Nom station, Badge EN DIRECT, Langue -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <a href="../03-accueil-direct/AccueilDirect.html" aria-label="Retour à l&#39;accueil" class="w-touch-min h-touch-min rounded-full bg-dark-surface-container flex items-center justify-center text-blanc hover:bg-vert-profond">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">keyboard_arrow_down</span>
+      </a>
+
+      <div class="flex flex-col items-center text-center">
+        <span class="font-label text-label-sm text-or uppercase tracking-wider" data-design-text-token="label-sm">RADIO IQRA BF</span>
+        <!-- COMPONENT: badge-live -->
+        <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-live text-on-live mt-gutter-xs" data-component-id="badge-live" data-component-type="feedback" data-component-variant="badge-live">
+          <span class="w-1.5 h-1.5 rounded-full bg-blanc inline-block" aria-hidden="true"></span>
+          <span id="live-text" class="font-label text-label-sm uppercase" data-design-text-token="label-sm">EN DIRECT</span>
+        </span>
+      </div>
+
+      <button type="button" onclick="toggleLang()" aria-label="Changer de langue" class="w-touch-min h-touch-min rounded-full bg-dark-surface-container flex items-center justify-center text-or">
+        <span id="lang-label" class="font-label text-label-md" data-design-text-token="label-md">ع</span>
+      </button>
+    </header>
+
+    <!-- Illustration audio abstraite / motif islamique discret -->
+    <section class="flex flex-col items-center text-center gap-gutter-xl my-auto">
+      <div class="w-60 h-60 rounded-full bg-vert-profond border border-or/40 flex items-center justify-center relative shadow-xl">
+        <svg aria-hidden="true" class="w-52 h-52" viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="90" stroke="#C9A44C" stroke-opacity="0.25" stroke-width="1"></circle>
+          <rect x="44" y="44" width="112" height="112" stroke="#C9A44C" stroke-opacity="0.35" stroke-width="1"></rect>
+          <rect x="44" y="44" width="112" height="112" stroke="#C9A44C" stroke-opacity="0.35" stroke-width="1" transform="rotate(45 100 100)"></rect>
+          <circle cx="100" cy="100" r="46" stroke="#C9A44C" stroke-opacity="0.5" stroke-width="1.2"></circle>
+        </svg>
+        <div class="absolute inset-0 flex items-center justify-center">
+          <span class="material-symbols-outlined text-[52px] text-or" aria-hidden="true">graphic_eq</span>
+        </div>
+      </div>
+
+      <!-- Titre dynamique du contenu + indicateur de lecture -->
+      <div class="flex flex-col items-center gap-gutter-xs px-gutter-md">
+        <span id="dynamic-tag" class="font-label text-label-sm text-or uppercase" data-design-text-token="label-sm">
+          Donnée dynamique du flux
+        </span>
+        <h1 id="content-title" class="font-headline text-headline-lg text-blanc text-balance" data-design-text-token="headline-lg">
+          Diffusion en direct
+        </h1>
+        <p id="content-subtitle" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+          RADIO IQRA BF • Prototype visuel (état lecture)
+        </p>
+      </div>
+    </section>
+
+    <!-- Contrôles du lecteur radio : Partage, Lecture/Pause centrale, Informations, Volume -->
+    <footer class="flex flex-col gap-gutter-lg pb-4">
+      <div class="flex items-center justify-center gap-gutter-xl">
+        <button type="button" onclick="showShareNote()" aria-label="Partager le direct" class="w-touch-min h-touch-min rounded-full bg-dark-surface-container text-blanc-casse inline-flex items-center justify-center hover:bg-vert-profond">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">share</span>
+        </button>
+
+        <a href="../04-lecteur-pause/LecteurPause.html" aria-label="Mettre en pause" class="w-20 h-20 rounded-full bg-or text-on-or inline-flex items-center justify-center shadow-lg transition-transform duration-state-change hover:scale-105 active:scale-95">
+          <span class="material-symbols-outlined text-[40px]" aria-hidden="true">pause</span>
+        </a>
+
+        <button type="button" onclick="toggleInfo()" aria-label="Informations disponibles" class="w-touch-min h-touch-min rounded-full bg-dark-surface-container text-blanc-casse inline-flex items-center justify-center hover:bg-vert-profond">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">info</span>
+        </button>
+      </div>
+
+      <p id="action-feedback" hidden class="text-center font-body text-body-sm text-or" data-design-text-token="body-sm"></p>
+
+      <!-- Contrôle du volume -->
+      <div class="flex items-center gap-gutter-md px-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant" aria-hidden="true">volume_down</span>
+        <input type="range" min="0" max="100" value="75" aria-label="Volume audio" class="flex-1 accent-or h-1.5 bg-dark-surface-container-high rounded-full cursor-pointer">
+        <span class="material-symbols-outlined text-[20px] text-or" aria-hidden="true">volume_up</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    let lang = 'fr';
+    function toggleLang() {
+      lang = lang === 'fr' ? 'ar' : 'fr';
+      document.documentElement.setAttribute('dir', lang === 'fr' ? 'ltr' : 'rtl');
+      document.documentElement.setAttribute('lang', lang);
+      document.getElementById('lang-label').textContent = lang === 'fr' ? 'ع' : 'FR';
+      document.getElementById('live-text').textContent = lang === 'fr' ? 'EN DIRECT' : 'مباشر';
+      document.getElementById('dynamic-tag').textContent = lang === 'fr' ? 'Donnée dynamique du flux' : 'بيانات البث المباشر';
+      document.getElementById('content-title').textContent = lang === 'fr' ? 'Diffusion en direct' : 'البث المباشر';
+      document.getElementById('content-subtitle').textContent = lang === 'fr' ? 'RADIO IQRA BF • Lecture active' : 'إذاعة اقرأ • قيد التشغيل';
+    }
+    function showShareNote() {
+      const el = document.getElementById('action-feedback');
+      el.hidden = false;
+      el.textContent = lang === 'fr' ? 'Partage natif système (Android / iOS)' : 'مشاركة عبر النظام';
+    }
+    function toggleInfo() {
+      const el = document.getElementById('action-feedback');
+      el.hidden = false;
+      el.textContent = lang === 'fr' ? 'Informations de l\'antenne : données dynamiques en attente du flux.' : 'بيانات البث: في انتظار الربط المباشر.';
+    }
+  </script>
+
+
+</body></html>

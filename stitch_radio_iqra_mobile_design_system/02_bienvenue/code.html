@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 — Bienvenue — RADIO IQRA BF</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'vert-profond': '#073D32',
+        'vert-nuit': '#101C19',
+        'or': '#C9A44C',
+        'on-or': '#251A00',
+        'blanc': '#FFFFFF',
+        'blanc-casse': '#F5F4EF',
+        'live': '#BA1A1A',
+        'on-live': '#FFFFFF',
+        'success': '#1E4F43',
+        'on-success': '#FFFFFF',
+        'light-primary': '#073D32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BBEDDD',
+        'light-on-primary-container': '#002019',
+        'light-secondary': '#775A01',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD2',
+        'light-on-secondary-container': '#251A00',
+        'light-surface': '#F5F4EF',
+        'light-on-surface': '#101C19',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#F6FEF9',
+        'light-surface-container-high': '#E6F4EE',
+        'light-on-surface-variant': '#3D4946',
+        'light-outline': '#6D7A76',
+        'light-outline-variant': '#DCE4E0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#84B5A6',
+        'dark-on-primary': '#002019',
+        'dark-primary-container': '#073D32',
+        'dark-on-primary-container': '#C9FBEB',
+        'dark-secondary': '#C9A44C',
+        'dark-on-secondary': '#251A00',
+        'dark-secondary-container': '#3F2E00',
+        'dark-on-secondary-container': '#FFDF9A',
+        'dark-surface': '#101C19',
+        'dark-on-surface': '#F5F4EF',
+        'dark-surface-container': '#152320',
+        'dark-surface-container-low': '#0C1613',
+        'dark-surface-container-high': '#1E2E2A',
+        'dark-on-surface-variant': '#BCCAC4',
+        'dark-outline': '#86948F',
+        'dark-outline-variant': '#27332F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'touch-min': '48px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'arabic-headline': ['24px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'arabic-body': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'arabic-label': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <main class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface relative flex flex-col justify-between px-gutter-lg pt-12 pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- En-tête : accès langue & bouton Passer -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <button id="btn-lang-top" type="button" onclick="toggleLang()" aria-label="Changer de langue" class="min-h-touch-min px-gutter-md rounded-full bg-light-surface-container border border-light-outline-variant inline-flex items-center gap-gutter-xs text-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">translate</span>
+        <span id="top-lang-label" class="font-label text-label-md" data-design-text-token="label-md">العربية</span>
+      </button>
+
+      <a href="../03-accueil-direct/AccueilDirect.html" class="min-h-touch-min px-gutter-md inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-primary">
+        <span id="skip-label" class="font-label text-label-lg" data-design-text-token="label-lg">Passer</span>
+      </a>
+    </header>
+
+    <!-- Bloc central : Identité + Message de bienvenue -->
+    <section class="flex flex-col items-center text-center gap-gutter-xl my-auto py-gutter-xl">
+      <!-- Emplacement réservé logo (version fond clair) -->
+      <div class="w-24 h-24 rounded-xl bg-light-surface-container border-2 border-dashed border-light-primary flex flex-col items-center justify-center gap-gutter-xs shadow-sm" data-component-id="logo-radio-light" data-component-type="navigation" data-component-variant="logo-light">
+        <span class="material-symbols-outlined text-[36px] text-light-primary" aria-hidden="true">radio</span>
+        <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Logo</span>
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-md">
+        <span id="brand-name" class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">
+          RADIO IQRA BF
+        </span>
+        <h1 id="welcome-title" class="font-display text-display-lg-mobile text-light-primary text-balance" data-design-text-token="display-lg-mobile">
+          Bienvenue sur La Voix du saint Coran
+        </h1>
+        <p id="welcome-desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+          Écoutez la radio en direct, retrouvez vos émissions et consultez les horaires de prière au quotidien.
+        </p>
+      </div>
+
+      <!-- Sélecteur Français / العربية -->
+      <div class="w-full flex flex-col items-center gap-gutter-sm">
+        <span id="lang-prompt" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+          Choisissez votre langue
+        </span>
+        <div role="group" aria-label="Sélection de la langue" class="w-full grid grid-cols-2 p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant gap-gutter-xs" data-component-id="language-selector" data-component-type="navigation" data-component-variant="language-selector">
+          <button id="lang-fr-btn" type="button" onclick="setLang(&#39;fr&#39;)" aria-pressed="true" class="min-h-touch-min rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Français</span>
+          </button>
+          <button id="lang-ar-btn" type="button" onclick="setLang(&#39;ar&#39;)" aria-pressed="false" lang="ar" class="min-h-touch-min rounded-sm bg-transparent text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change">
+            <span style="font-family: &#39;Amiri&#39;, serif;" class="text-arabic-label" data-design-text-token="arabic-label">العربية</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Actions inférieures -->
+    <footer class="flex flex-col gap-gutter-sm pb-4">
+      <!-- COMPONENT: button-primary -->
+      <a href="../03-accueil-direct/AccueilDirect.html" class="w-full min-h-touch-min px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center gap-gutter-sm shadow-sm transition-colors duration-state-change hover:bg-vert-nuit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+        <span id="start-label" class="font-label text-label-lg" data-design-text-token="label-lg">Commencer</span>
+        <span id="start-arrow" class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </a>
+    </footer>
+
+  </main>
+
+  <script>
+    let currentLang = 'fr';
+    const copy = {
+      fr: {
+        dir: 'ltr',
+        topLang: 'العربية',
+        skip: 'Passer',
+        brand: 'RADIO IQRA BF',
+        title: 'Bienvenue sur La Voix du saint Coran',
+        desc: 'Écoutez la radio en direct, retrouvez vos émissions et consultez les horaires de prière au quotidien.',
+        langPrompt: 'Choisissez votre langue',
+        start: 'Commencer',
+        arrow: 'arrow_forward'
+      },
+      ar: {
+        dir: 'rtl',
+        topLang: 'Français',
+        skip: 'تخطي',
+        brand: 'إذاعة اقرأ — RADIO IQRA BF',
+        title: 'مرحباً بكم في إذاعة اقرأ',
+        desc: 'استمع إلى البث المباشر للقرآن الكريم، وتابع البرامج الدينية ومواقيت الصلاة بسهولة.',
+        langPrompt: 'اختر لغتك المفضلة',
+        start: 'ابدأ الآن',
+        arrow: 'arrow_back'
+      }
+    };
+
+    function setLang(lang) {
+      currentLang = lang;
+      const c = copy[lang];
+      document.documentElement.setAttribute('dir', c.dir);
+      document.documentElement.setAttribute('lang', lang);
+      document.getElementById('top-lang-label').textContent = c.topLang;
+      document.getElementById('skip-label').textContent = c.skip;
+      document.getElementById('brand-name').textContent = c.brand;
+      document.getElementById('welcome-title').textContent = c.title;
+      document.getElementById('welcome-desc').textContent = c.desc;
+      document.getElementById('lang-prompt').textContent = c.langPrompt;
+      document.getElementById('start-label').textContent = c.start;
+      document.getElementById('start-arrow').textContent = c.arrow;
+
+      const frBtn = document.getElementById('lang-fr-btn');
+      const arBtn = document.getElementById('lang-ar-btn');
+      if (lang === 'fr') {
+        frBtn.className = 'min-h-touch-min rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center transition-colors duration-state-change';
+        arBtn.className = 'min-h-touch-min rounded-sm bg-transparent text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change';
+        frBtn.setAttribute('aria-pressed', 'true');
+        arBtn.setAttribute('aria-pressed', 'false');
+      } else {
+        arBtn.className = 'min-h-touch-min rounded-sm bg-light-primary text-light-on-primary inline-flex items-center justify-center transition-colors duration-state-change';
+        frBtn.className = 'min-h-touch-min rounded-sm bg-transparent text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change';
+        arBtn.setAttribute('aria-pressed', 'true');
+        frBtn.setAttribute('aria-pressed', 'false');
+      }
+    }
+
+    function toggleLang() {
+      setLang(currentLang === 'fr' ? 'ar' : 'fr');
+    }
+  </script>
+
+
+</body></html>
